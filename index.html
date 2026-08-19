@@ -1,0 +1,1258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RoboFlow — Intelligent Robotic Workcells</title>
+  <meta name="description" content="A conceptual platform for designing and deploying intelligent robotic systems through perception, AI and automation." />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Preconnect for performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════
+       NAVBAR
+  ═══════════════════════════════════════════════ -->
+  <header>
+    <nav class="navbar" id="navbar" aria-label="Main navigation">
+      <div class="navbar__inner">
+
+        <!-- Brand -->
+        <a href="#" class="navbar__brand" id="navbar-logo" aria-label="RoboFlow — return to top">
+          <svg class="navbar__logo-mark" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <!-- Mechanical joint / linkage logo -->
+            <circle cx="14" cy="14" r="3.5" fill="#B7FF3C"/>
+            <line x1="14" y1="10.5" x2="14" y2="2" stroke="#B7FF3C" stroke-width="1.5" stroke-linecap="round"/>
+            <circle cx="14" cy="2" r="2" fill="none" stroke="rgba(183,255,60,0.5)" stroke-width="1.2"/>
+            <line x1="14" y1="17.5" x2="14" y2="26" stroke="#B7FF3C" stroke-width="1.5" stroke-linecap="round"/>
+            <circle cx="14" cy="26" r="2" fill="none" stroke="rgba(183,255,60,0.5)" stroke-width="1.2"/>
+            <line x1="10.5" y1="14" x2="2" y2="14" stroke="#B7FF3C" stroke-width="1.5" stroke-linecap="round"/>
+            <circle cx="2" cy="14" r="2" fill="none" stroke="rgba(183,255,60,0.5)" stroke-width="1.2"/>
+            <line x1="17.5" y1="14" x2="26" y2="14" stroke="#B7FF3C" stroke-width="1.5" stroke-linecap="round"/>
+            <circle cx="26" cy="14" r="2" fill="none" stroke="rgba(183,255,60,0.5)" stroke-width="1.2"/>
+          </svg>
+          <span class="navbar__wordmark">RoboFlow</span>
+        </a>
+
+        <!-- Desktop nav -->
+        <nav class="navbar__nav" aria-label="Site sections">
+          <a href="#platform">Platform</a>
+          <a href="#solutions">Solutions</a>
+          <a href="#workflow">Workflow</a>
+          <a href="#technology">Technology</a>
+        </nav>
+
+        <!-- Desktop actions -->
+        <div class="navbar__actions">
+          <a href="#cta" class="navbar__contact">Contact</a>
+          <a href="#platform" class="btn btn-primary navbar__cta">
+            Explore Platform <span class="btn-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <!-- Mobile hamburger -->
+        <button
+          class="navbar__hamburger"
+          id="hamburger-btn"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+      </div>
+    </nav>
+
+    <!-- Mobile nav overlay -->
+    <div class="mobile-nav" id="mobile-nav" role="dialog" aria-label="Mobile navigation" aria-modal="true">
+      <button class="mobile-nav__close" id="mobile-nav-close" aria-label="Close navigation">✕</button>
+      <nav class="mobile-nav__links" aria-label="Mobile site sections">
+        <a href="#platform">Platform</a>
+        <a href="#solutions">Solutions</a>
+        <a href="#workflow">Workflow</a>
+        <a href="#technology">Technology</a>
+      </nav>
+      <a href="#platform" class="btn btn-primary mobile-nav__cta">
+        Explore Platform <span class="btn-arrow" aria-hidden="true">→</span>
+      </a>
+    </div>
+  </header>
+
+
+  <main>
+
+    <!-- ═══════════════════════════════════════════════
+         HERO
+    ═══════════════════════════════════════════════ -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="hero__inner">
+
+          <!-- Left: copy -->
+          <div class="hero__content">
+            <div class="hero__eyebrow" aria-label="Product category">
+              <span class="hero__eyebrow-text">Robotics</span>
+              <span class="hero__eyebrow-sep" aria-hidden="true">×</span>
+              <span class="hero__eyebrow-text">AI</span>
+            </div>
+
+            <h1 class="hero__heading" id="hero-heading">
+              Engineering intelligence<br>into every movement.
+            </h1>
+
+            <p class="hero__desc">
+              RoboFlow connects robotic hardware, perception, and intelligent automation
+              into a single workflow for designing and deploying real-world robotic systems.
+            </p>
+
+            <div class="hero__actions">
+              <a href="#platform" class="btn btn-primary" id="hero-cta-primary">
+                Explore Platform <span class="btn-arrow" aria-hidden="true">→</span>
+              </a>
+              <a href="#workflow" class="btn btn-secondary" id="hero-cta-secondary">
+                See How It Works <span aria-hidden="true">↓</span>
+              </a>
+            </div>
+
+            <div class="hero__status-wrap">
+              <div class="hero__system-online">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span class="label">System Online</span>
+              </div>
+              <div class="hero__status-bar" role="status" aria-label="System status">
+                <div class="hero__status-item">
+                  <span class="hero__status-label">Vision</span>
+                  <span class="hero__status-val">Active</span>
+                </div>
+                <div class="hero__status-sep" aria-hidden="true"></div>
+                <div class="hero__status-item">
+                  <span class="hero__status-label">Robot</span>
+                  <span class="hero__status-val">Ready</span>
+                </div>
+                <div class="hero__status-sep" aria-hidden="true"></div>
+                <div class="hero__status-item">
+                  <span class="hero__status-label">Conveyor</span>
+                  <span class="hero__status-val warn">Running</span>
+                </div>
+                <div class="hero__status-sep" aria-hidden="true"></div>
+                <div class="hero__status-item">
+                  <span class="hero__status-label">AI Engine</span>
+                  <span class="hero__status-val blue">Active</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: workcell visualization -->
+          <div class="workcell" id="workcell" aria-label="Interactive robotic workcell visualization">
+            <div class="workcell__svg-wrap">
+
+              <svg viewBox="0 0 560 520" fill="none" xmlns="http://www.w3.org/2000/svg"
+                   role="img" aria-label="Robotic workcell diagram showing robot arm, conveyor, vision camera, and data flow">
+
+                <!-- Background grid lines (subtle engineering feel) -->
+                <defs>
+                  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+                    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(255,255,255,0.03)" stroke-width="1"/>
+                  </pattern>
+                  <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#B7FF3C"/>
+                    <stop offset="100%" stop-color="#66D9FF"/>
+                  </linearGradient>
+                  <filter id="glow">
+                    <feGaussianBlur stdDeviation="3" result="blur"/>
+                    <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+                  </filter>
+                </defs>
+
+                <rect width="560" height="520" fill="url(#grid)" rx="8"/>
+
+                <!-- ── DATA FLOW LINES ─────────────────────── -->
+                <!-- Vision → AI Engine -->
+                <line x1="440" y1="90" x2="440" y2="165"
+                      stroke="rgba(102,217,255,0.25)" stroke-width="1.5"
+                      class="flow-line" aria-hidden="true"/>
+                <!-- AI Engine → Controller -->
+                <line x1="440" y1="195" x2="440" y2="255"
+                      stroke="rgba(102,217,255,0.25)" stroke-width="1.5"
+                      class="flow-line" aria-hidden="true"/>
+                <!-- Controller → Robot arm link -->
+                <line x1="430" y1="285" x2="300" y2="240"
+                      stroke="rgba(183,255,60,0.2)" stroke-width="1.5"
+                      class="flow-line" aria-hidden="true"/>
+
+                <!-- ── ROBOT ARM ──────────────────────────── -->
+                <!-- Clickable area for robot arm -->
+                <g class="wc-component" id="wc-robot"
+                   role="button" aria-label="Robot arm — click for details" tabindex="0">
+                  <!-- Highlight area -->
+                  <rect class="wc-highlight" x="80" y="80" width="260" height="280"
+                        rx="8" fill="rgba(183,255,60,0.04)" stroke="rgba(183,255,60,0.15)"
+                        stroke-width="1"/>
+
+                  <g class="robot-arm-group">
+                    <!-- Base -->
+                    <rect x="175" y="300" width="60" height="14" rx="3"
+                          fill="#11151A" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
+                    <rect x="183" y="294" width="44" height="8" rx="2"
+                          fill="#171C22" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+
+                    <!-- Segment 1 (lower arm) -->
+                    <line x1="205" y1="294" x2="205" y2="230"
+                          stroke="#2A3340" stroke-width="14" stroke-linecap="round"/>
+                    <line x1="205" y1="294" x2="205" y2="230"
+                          stroke="rgba(255,255,255,0.1)" stroke-width="1" stroke-linecap="round"/>
+
+                    <!-- Joint 1 -->
+                    <circle cx="205" cy="228" r="9" fill="#11151A" stroke="rgba(255,255,255,0.15)" stroke-width="1.5"/>
+                    <circle cx="205" cy="228" r="4" fill="#B7FF3C" opacity="0.9"/>
+
+                    <!-- Segment 2 -->
+                    <line x1="205" y1="228" x2="230" y2="175"
+                          stroke="#2A3340" stroke-width="11" stroke-linecap="round"/>
+                    <line x1="205" y1="228" x2="230" y2="175"
+                          stroke="rgba(255,255,255,0.08)" stroke-width="1" stroke-linecap="round"/>
+
+                    <!-- Joint 2 -->
+                    <circle cx="230" cy="173" r="8" fill="#11151A" stroke="rgba(255,255,255,0.15)" stroke-width="1.5"/>
+                    <circle cx="230" cy="173" r="3.5" fill="#B7FF3C" opacity="0.7"/>
+
+                    <!-- Segment 3 (upper arm) -->
+                    <line x1="230" y1="173" x2="280" y2="135"
+                          stroke="#2A3340" stroke-width="9" stroke-linecap="round"/>
+                    <line x1="230" y1="173" x2="280" y2="135"
+                          stroke="rgba(255,255,255,0.07)" stroke-width="1" stroke-linecap="round"/>
+
+                    <!-- Joint 3 -->
+                    <circle cx="280" cy="133" r="7" fill="#11151A" stroke="rgba(255,255,255,0.15)" stroke-width="1.5"/>
+                    <circle cx="280" cy="133" r="3" fill="#66D9FF" opacity="0.8"/>
+
+                    <!-- Segment 4 (forearm) -->
+                    <line x1="280" y1="133" x2="300" y2="105"
+                          stroke="#2A3340" stroke-width="7" stroke-linecap="round"/>
+
+                    <!-- Joint 4 -->
+                    <circle cx="300" cy="103" r="6" fill="#11151A" stroke="rgba(255,255,255,0.15)" stroke-width="1.5"/>
+                    <circle cx="300" cy="103" r="2.5" fill="#B7FF3C" opacity="0.6"/>
+
+                    <!-- End effector / gripper -->
+                    <line x1="300" y1="103" x2="318" y2="85"
+                          stroke="#2A3340" stroke-width="5" stroke-linecap="round"/>
+                    <!-- Gripper fingers -->
+                    <line x1="318" y1="84" x2="313" y2="75"
+                          stroke="#B7FF3C" stroke-width="2.5" stroke-linecap="round" opacity="0.8"/>
+                    <line x1="318" y1="84" x2="325" y2="75"
+                          stroke="#B7FF3C" stroke-width="2.5" stroke-linecap="round" opacity="0.8"/>
+                    <circle cx="318" cy="84" r="3" fill="none" stroke="#B7FF3C" stroke-width="1.5" opacity="0.6"/>
+
+                    <!-- Arm label -->
+                    <text x="132" y="210" font-family="Inter, sans-serif" font-size="9"
+                          font-weight="700" letter-spacing="0.14em"
+                          fill="rgba(255,255,255,0.3)" text-anchor="middle">ROBOT</text>
+                    <text x="132" y="222" font-family="Inter, sans-serif" font-size="9"
+                          font-weight="700" letter-spacing="0.14em"
+                          fill="rgba(255,255,255,0.3)" text-anchor="middle">ARM</text>
+
+                    <!-- Axis labels -->
+                    <text x="194" y="225" font-family="Inter, sans-serif" font-size="7"
+                          fill="rgba(183,255,60,0.5)" text-anchor="end">J1</text>
+                    <text x="219" y="172" font-family="Inter, sans-serif" font-size="7"
+                          fill="rgba(183,255,60,0.5)" text-anchor="end">J2</text>
+                    <text x="270" y="132" font-family="Inter, sans-serif" font-size="7"
+                          fill="rgba(183,255,60,0.5)" text-anchor="end">J3</text>
+                  </g>
+                </g>
+
+                <!-- ── CONVEYOR ──────────────────────────── -->
+                <g class="wc-component" id="wc-conveyor"
+                   role="button" aria-label="Conveyor — click for details" tabindex="0">
+                  <rect class="wc-highlight" x="40" y="300" width="370" height="100"
+                        rx="8" fill="rgba(255,184,77,0.04)" stroke="rgba(255,184,77,0.12)"
+                        stroke-width="1"/>
+
+                  <!-- Conveyor body -->
+                  <rect x="60" y="318" width="320" height="28" rx="4"
+                        fill="#0D1014" stroke="rgba(255,255,255,0.1)" stroke-width="1.5"/>
+
+                  <!-- Belt lines -->
+                  <line x1="60" y1="326" x2="380" y2="326" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+                  <line x1="60" y1="338" x2="380" y2="338" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
+
+                  <!-- Belt segments (vertical lines) -->
+                  <g stroke="rgba(255,255,255,0.06)" stroke-width="1">
+                    <line x1="90" y1="318" x2="90" y2="346"/>
+                    <line x1="130" y1="318" x2="130" y2="346"/>
+                    <line x1="170" y1="318" x2="170" y2="346"/>
+                    <line x1="210" y1="318" x2="210" y2="346"/>
+                    <line x1="250" y1="318" x2="250" y2="346"/>
+                    <line x1="290" y1="318" x2="290" y2="346"/>
+                    <line x1="330" y1="318" x2="330" y2="346"/>
+                  </g>
+
+                  <!-- Rollers -->
+                  <ellipse cx="60" cy="332" rx="8" ry="10" fill="#11151A" stroke="rgba(255,255,255,0.15)" stroke-width="1.5"/>
+                  <ellipse cx="380" cy="332" rx="8" ry="10" fill="#11151A" stroke="rgba(255,255,255,0.15)" stroke-width="1.5"/>
+
+                  <!-- Moving parts on conveyor -->
+                  <g class="conveyor-part" aria-hidden="true">
+                    <!-- Part 1 -->
+                    <rect x="95" y="320" width="28" height="26" rx="2"
+                          fill="#171C22" stroke="rgba(255,255,255,0.15)" stroke-width="1.2"/>
+                    <rect x="102" y="326" width="14" height="14" rx="1"
+                          fill="rgba(102,217,255,0.15)" stroke="rgba(102,217,255,0.3)" stroke-width="1"/>
+
+                    <!-- Part 2 -->
+                    <rect x="165" y="320" width="28" height="26" rx="2"
+                          fill="#171C22" stroke="rgba(255,255,255,0.15)" stroke-width="1.2"/>
+                    <rect x="172" y="326" width="14" height="14" rx="1"
+                          fill="rgba(183,255,60,0.12)" stroke="rgba(183,255,60,0.25)" stroke-width="1"/>
+
+                    <!-- Part 3 (at inspection point) -->
+                    <rect x="235" y="320" width="28" height="26" rx="2"
+                          fill="#171C22" stroke="rgba(255,184,77,0.3)" stroke-width="1.2"/>
+                    <text x="249" y="336" font-family="Inter,sans-serif" font-size="6"
+                          fill="rgba(255,184,77,0.7)" text-anchor="middle" font-weight="700">i</text>
+                  </g>
+
+                  <!-- Labels -->
+                  <text x="220" y="362" font-family="Inter, sans-serif" font-size="9"
+                        font-weight="700" letter-spacing="0.14em"
+                        fill="rgba(255,255,255,0.25)" text-anchor="middle">CONVEYOR</text>
+
+                  <text x="100" y="310" font-family="Inter, sans-serif" font-size="7"
+                        fill="rgba(255,255,255,0.2)" text-anchor="middle">PART</text>
+                  <text x="180" y="310" font-family="Inter, sans-serif" font-size="7"
+                        fill="rgba(255,255,255,0.2)" text-anchor="middle">PART</text>
+                  <text x="249" y="310" font-family="Inter, sans-serif" font-size="7"
+                        fill="rgba(255,184,77,0.4)" text-anchor="middle">INSPECT</text>
+                </g>
+
+                <!-- ── VISION CAMERA ──────────────────────── -->
+                <g class="wc-component" id="wc-vision"
+                   role="button" aria-label="Vision system — click for details" tabindex="0">
+                  <rect class="wc-highlight" x="370" y="40" width="150" height="240"
+                        rx="8" fill="rgba(102,217,255,0.04)" stroke="rgba(102,217,255,0.15)"
+                        stroke-width="1"/>
+
+                  <!-- Camera body -->
+                  <rect x="400" y="55" width="60" height="40" rx="4"
+                        fill="#11151A" stroke="rgba(102,217,255,0.4)" stroke-width="1.5"/>
+                  <circle cx="430" cy="75" r="13" fill="#0D1014" stroke="rgba(102,217,255,0.5)" stroke-width="1.5"/>
+                  <circle cx="430" cy="75" r="8" fill="rgba(102,217,255,0.1)" stroke="rgba(102,217,255,0.3)" stroke-width="1"/>
+                  <circle cx="430" cy="75" r="4" fill="rgba(102,217,255,0.4)"/>
+
+                  <!-- Camera mount line -->
+                  <line x1="430" y1="95" x2="430" y2="140"
+                        stroke="rgba(255,255,255,0.15)" stroke-width="2" stroke-dasharray="4 4"/>
+
+                  <!-- Scan beam -->
+                  <g class="vision-scan" opacity="0.6" aria-hidden="true">
+                    <path d="M 408 140 L 380 200 L 460 200 L 445 140 Z"
+                          fill="rgba(102,217,255,0.05)" stroke="rgba(102,217,255,0.2)" stroke-width="1"/>
+                    <line x1="416" y1="140" x2="390" y2="200"
+                          stroke="rgba(102,217,255,0.15)" stroke-width="1"/>
+                    <line x1="435" y1="140" x2="435" y2="200"
+                          stroke="rgba(102,217,255,0.15)" stroke-width="1"/>
+                  </g>
+
+                  <!-- Label -->
+                  <text x="430" y="50" font-family="Inter, sans-serif" font-size="9"
+                        font-weight="700" letter-spacing="0.14em"
+                        fill="rgba(102,217,255,0.7)" text-anchor="middle">VISION</text>
+                </g>
+
+                <!-- ── DATA FLOW PANEL (right side) ──────── -->
+                <g aria-hidden="true">
+                  <!-- Panel bg -->
+                  <rect x="420" y="155" width="120" height="145" rx="6"
+                        fill="#0D1014" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+
+                  <!-- AI ENGINE block -->
+                  <rect x="435" y="168" width="90" height="28" rx="3"
+                        fill="#11151A" stroke="rgba(102,217,255,0.25)" stroke-width="1"/>
+                  <text x="480" y="186" font-family="Inter, sans-serif" font-size="8"
+                        font-weight="700" letter-spacing="0.1em"
+                        fill="rgba(102,217,255,0.8)" text-anchor="middle">AI ENGINE</text>
+
+                  <!-- Arrow -->
+                  <text x="480" y="210" font-family="Inter, sans-serif" font-size="10"
+                        fill="rgba(255,255,255,0.2)" text-anchor="middle">↓</text>
+
+                  <!-- CONTROLLER block -->
+                  <rect x="435" y="218" width="90" height="28" rx="3"
+                        fill="#11151A" stroke="rgba(183,255,60,0.2)" stroke-width="1"/>
+                  <text x="480" y="232" font-family="Inter, sans-serif" font-size="7"
+                        font-weight="700" letter-spacing="0.1em"
+                        fill="rgba(183,255,60,0.7)" text-anchor="middle">ROBOT</text>
+                  <text x="480" y="241" font-family="Inter, sans-serif" font-size="7"
+                        font-weight="700" letter-spacing="0.1em"
+                        fill="rgba(183,255,60,0.7)" text-anchor="middle">CONTROLLER</text>
+
+                  <!-- Arrow -->
+                  <text x="480" y="264" font-family="Inter, sans-serif" font-size="10"
+                        fill="rgba(255,255,255,0.2)" text-anchor="middle">↓</text>
+
+                  <!-- ROBOT block -->
+                  <rect x="435" y="270" width="90" height="24" rx="3"
+                        fill="#11151A" stroke="rgba(183,255,60,0.35)" stroke-width="1"/>
+                  <text x="480" y="285" font-family="Inter, sans-serif" font-size="8"
+                        font-weight="700" letter-spacing="0.1em"
+                        fill="rgba(183,255,60,0.9)" text-anchor="middle">ROBOT</text>
+                </g>
+
+                <!-- ── SENSOR INDICATORS ──────────────────── -->
+                <g aria-hidden="true">
+                  <!-- FORCE sensor -->
+                  <rect x="60" y="380" width="72" height="22" rx="3"
+                        fill="#0D1014" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+                  <circle cx="73" cy="391" r="3" fill="rgba(183,255,60,0.6)"/>
+                  <text x="80" y="395" font-family="Inter, sans-serif" font-size="8"
+                        font-weight="700" letter-spacing="0.1em"
+                        fill="rgba(255,255,255,0.4)">FORCE</text>
+
+                  <!-- ENCODER sensor -->
+                  <rect x="148" y="380" width="82" height="22" rx="3"
+                        fill="#0D1014" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+                  <circle cx="161" cy="391" r="3" fill="rgba(102,217,255,0.6)"/>
+                  <text x="168" y="395" font-family="Inter, sans-serif" font-size="8"
+                        font-weight="700" letter-spacing="0.1em"
+                        fill="rgba(255,255,255,0.4)">ENCODER</text>
+
+                  <!-- LIDAR sensor -->
+                  <rect x="246" y="380" width="66" height="22" rx="3"
+                        fill="#0D1014" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+                  <circle cx="259" cy="391" r="3" fill="rgba(255,184,77,0.6)"/>
+                  <text x="266" y="395" font-family="Inter, sans-serif" font-size="8"
+                        font-weight="700" letter-spacing="0.1em"
+                        fill="rgba(255,255,255,0.4)">LIDAR</text>
+                </g>
+
+              </svg><!-- end main SVG -->
+
+            </div><!-- .workcell__svg-wrap -->
+
+            <!-- Component info panel -->
+            <div class="wc-info-panel" id="wc-info-panel" role="status" aria-live="polite" aria-label="Component details">
+              <div class="wc-info-panel__header">
+                <span class="wc-info-panel__title" id="wcp-title">ROBOT ARM</span>
+                <span class="wc-info-panel__status">
+                  <span class="status-dot" aria-hidden="true"></span>
+                  <span id="wcp-status">READY</span>
+                </span>
+              </div>
+              <div class="wc-info-panel__grid" id="wcp-grid">
+                <!-- filled by JS -->
+              </div>
+            </div>
+
+          </div><!-- .workcell -->
+
+        </div><!-- .hero__inner -->
+      </div><!-- .container -->
+    </section>
+
+
+    <!-- ═══════════════════════════════════════════════
+         TECHNOLOGY STRIP
+    ═══════════════════════════════════════════════ -->
+    <div class="tech-strip" aria-label="Technology categories">
+      <div class="container tech-strip__inner">
+        <span class="label tech-strip__label">Built for modern automation</span>
+        <div class="tech-strip__items" aria-hidden="true">
+          <div class="tech-strip__track" id="tech-track">
+            <!-- duplicated for seamless loop -->
+            <div class="tech-strip__item"><span class="tech-strip__item-name">Robotics</span><span class="tech-strip__item-sep">·</span></div>
+            <div class="tech-strip__item"><span class="tech-strip__item-name">Computer Vision</span><span class="tech-strip__item-sep">·</span></div>
+            <div class="tech-strip__item"><span class="tech-strip__item-name">Embedded Systems</span><span class="tech-strip__item-sep">·</span></div>
+            <div class="tech-strip__item"><span class="tech-strip__item-name">Industrial Automation</span><span class="tech-strip__item-sep">·</span></div>
+            <div class="tech-strip__item"><span class="tech-strip__item-name">AI / ML</span><span class="tech-strip__item-sep">·</span></div>
+            <div class="tech-strip__item"><span class="tech-strip__item-name">Motion Planning</span><span class="tech-strip__item-sep">·</span></div>
+            <div class="tech-strip__item"><span class="tech-strip__item-name">Sensor Fusion</span><span class="tech-strip__item-sep">·</span></div>
+            <!-- Duplicate for loop -->
+            <div class="tech-strip__item"><span class="tech-strip__item-name">Robotics</span><span class="tech-strip__item-sep">·</span></div>
+            <div class="tech-strip__item"><span class="tech-strip__item-name">Computer Vision</span><span class="tech-strip__item-sep">·</span></div>
+            <div class="tech-strip__item"><span class="tech-strip__item-name">Embedded Systems</span><span class="tech-strip__item-sep">·</span></div>
+            <div class="tech-strip__item"><span class="tech-strip__item-name">Industrial Automation</span><span class="tech-strip__item-sep">·</span></div>
+            <div class="tech-strip__item"><span class="tech-strip__item-name">AI / ML</span><span class="tech-strip__item-sep">·</span></div>
+            <div class="tech-strip__item"><span class="tech-strip__item-name">Motion Planning</span><span class="tech-strip__item-sep">·</span></div>
+            <div class="tech-strip__item"><span class="tech-strip__item-name">Sensor Fusion</span><span class="tech-strip__item-sep">·</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- ═══════════════════════════════════════════════
+         PLATFORM SECTION
+    ═══════════════════════════════════════════════ -->
+    <section class="platform" id="platform" aria-labelledby="platform-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 id="platform-heading">One workflow.<br>Every layer of the robot.</h2>
+          <p>From perception to motion, RoboFlow brings the pieces of an intelligent workcell into one system.</p>
+        </div>
+
+        <div class="platform__cards">
+
+          <!-- SEE -->
+          <article class="platform__card reveal reveal-delay-1">
+            <div class="platform__card-step">01 — SEE</div>
+            <div class="platform__card-visual" aria-hidden="true">
+              <!-- Camera scanning SVG -->
+              <svg viewBox="0 0 200 100" fill="none" xmlns="http://www.w3.org/2000/svg" width="200">
+                <!-- Conveyor -->
+                <rect x="20" y="72" width="160" height="18" rx="3" fill="#11151A" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+                <!-- Parts on conveyor -->
+                <rect x="40" y="74" width="22" height="14" rx="2" fill="#171C22" stroke="rgba(102,217,255,0.3)" stroke-width="1"/>
+                <rect x="90" y="74" width="22" height="14" rx="2" fill="#171C22" stroke="rgba(183,255,60,0.3)" stroke-width="1"/>
+                <!-- Camera -->
+                <rect x="86" y="8" width="28" height="20" rx="3" fill="#11151A" stroke="rgba(102,217,255,0.5)" stroke-width="1.5"/>
+                <circle cx="100" cy="18" r="7" fill="#0D1014" stroke="rgba(102,217,255,0.6)" stroke-width="1.2"/>
+                <circle cx="100" cy="18" r="3" fill="rgba(102,217,255,0.4)"/>
+                <!-- Mount -->
+                <line x1="100" y1="28" x2="100" y2="50" stroke="rgba(255,255,255,0.15)" stroke-width="1.5" stroke-dasharray="3 3"/>
+                <!-- Scan beam -->
+                <path d="M 86 50 L 70 72 L 130 72 L 118 50 Z" fill="rgba(102,217,255,0.06)" stroke="rgba(102,217,255,0.2)" stroke-width="1"/>
+                <line x1="100" y1="50" x2="100" y2="72" stroke="rgba(102,217,255,0.2)" stroke-width="1" stroke-dasharray="3 3"/>
+                <!-- Label -->
+                <text x="100" y="5" font-family="Inter,sans-serif" font-size="7" font-weight="700"
+                      letter-spacing="0.1em" fill="rgba(102,217,255,0.6)" text-anchor="middle">VISION</text>
+              </svg>
+            </div>
+            <div>
+              <h3 class="platform__card-title">Perception</h3>
+              <p class="platform__card-desc">Turn cameras and sensors into structured information about the physical world.</p>
+            </div>
+            <div class="platform__card-tags">
+              <span class="tag">Computer Vision</span>
+              <span class="tag">Object Detection</span>
+              <span class="tag">Tracking</span>
+              <span class="tag">Depth</span>
+            </div>
+          </article>
+
+          <!-- THINK -->
+          <article class="platform__card reveal reveal-delay-2">
+            <div class="platform__card-step">02 — THINK</div>
+            <div class="platform__card-visual" aria-hidden="true">
+              <!-- Data flow / network SVG -->
+              <svg viewBox="0 0 200 100" fill="none" xmlns="http://www.w3.org/2000/svg" width="200">
+                <!-- Nodes -->
+                <circle cx="100" cy="20" r="8" fill="#11151A" stroke="rgba(183,255,60,0.5)" stroke-width="1.5"/>
+                <circle cx="60" cy="55" r="7" fill="#11151A" stroke="rgba(183,255,60,0.3)" stroke-width="1.2"/>
+                <circle cx="140" cy="55" r="7" fill="#11151A" stroke="rgba(183,255,60,0.3)" stroke-width="1.2"/>
+                <circle cx="80" cy="85" r="6" fill="#11151A" stroke="rgba(102,217,255,0.4)" stroke-width="1.2"/>
+                <circle cx="120" cy="85" r="6" fill="#11151A" stroke="rgba(102,217,255,0.4)" stroke-width="1.2"/>
+                <circle cx="100" cy="50" r="5" fill="rgba(183,255,60,0.2)" stroke="rgba(183,255,60,0.6)" stroke-width="1"/>
+                <!-- Lines connecting nodes -->
+                <line x1="100" y1="28" x2="60" y2="48" stroke="rgba(183,255,60,0.2)" stroke-width="1" stroke-dasharray="3 3"/>
+                <line x1="100" y1="28" x2="140" y2="48" stroke="rgba(183,255,60,0.2)" stroke-width="1" stroke-dasharray="3 3"/>
+                <line x1="100" y1="28" x2="100" y2="45" stroke="rgba(183,255,60,0.3)" stroke-width="1.5"/>
+                <line x1="60" y1="62" x2="80" y2="79" stroke="rgba(102,217,255,0.2)" stroke-width="1" stroke-dasharray="3 3"/>
+                <line x1="140" y1="62" x2="120" y2="79" stroke="rgba(102,217,255,0.2)" stroke-width="1" stroke-dasharray="3 3"/>
+                <line x1="100" y1="55" x2="80" y2="79" stroke="rgba(183,255,60,0.15)" stroke-width="1"/>
+                <line x1="100" y1="55" x2="120" y2="79" stroke="rgba(183,255,60,0.15)" stroke-width="1"/>
+                <!-- Center highlight -->
+                <circle cx="100" cy="50" r="3" fill="#B7FF3C" opacity="0.8"/>
+                <!-- Label -->
+                <text x="100" y="15" font-family="Inter,sans-serif" font-size="7" font-weight="700"
+                      letter-spacing="0.1em" fill="rgba(183,255,60,0.7)" text-anchor="middle">AI ENGINE</text>
+              </svg>
+            </div>
+            <div>
+              <h3 class="platform__card-title">Intelligence</h3>
+              <p class="platform__card-desc">Transform sensor data into decisions using models, planning systems, and intelligent control logic.</p>
+            </div>
+            <div class="platform__card-tags">
+              <span class="tag">AI Models</span>
+              <span class="tag">Planning</span>
+              <span class="tag">Decision Making</span>
+              <span class="tag">Multimodal AI</span>
+            </div>
+          </article>
+
+          <!-- MOVE -->
+          <article class="platform__card reveal reveal-delay-3">
+            <div class="platform__card-step">03 — MOVE</div>
+            <div class="platform__card-visual" aria-hidden="true">
+              <!-- Robot arm with trajectory SVG -->
+              <svg viewBox="0 0 200 100" fill="none" xmlns="http://www.w3.org/2000/svg" width="200">
+                <!-- Base -->
+                <rect x="82" y="82" width="36" height="8" rx="2" fill="#11151A" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+                <!-- Arm segments -->
+                <line x1="100" y1="82" x2="100" y2="55" stroke="#2A3340" stroke-width="10" stroke-linecap="round"/>
+                <circle cx="100" cy="53" r="6" fill="#11151A" stroke="rgba(183,255,60,0.4)" stroke-width="1.5"/>
+                <circle cx="100" cy="53" r="3" fill="rgba(183,255,60,0.6)"/>
+                <line x1="100" y1="53" x2="130" y2="30" stroke="#2A3340" stroke-width="8" stroke-linecap="round"/>
+                <circle cx="130" cy="28" r="5" fill="#11151A" stroke="rgba(183,255,60,0.4)" stroke-width="1.5"/>
+                <circle cx="130" cy="28" r="2.5" fill="rgba(183,255,60,0.5)"/>
+                <line x1="130" y1="28" x2="148" y2="16" stroke="#2A3340" stroke-width="6" stroke-linecap="round"/>
+                <!-- End effector -->
+                <circle cx="148" cy="14" r="4" fill="none" stroke="#B7FF3C" stroke-width="1.5"/>
+                <line x1="148" y1="10" x2="143" y2="5" stroke="#B7FF3C" stroke-width="2" stroke-linecap="round"/>
+                <line x1="148" y1="10" x2="153" y2="5" stroke="#B7FF3C" stroke-width="2" stroke-linecap="round"/>
+                <!-- Trajectory arc -->
+                <path d="M 148 14 Q 130 60 80 75" stroke="rgba(183,255,60,0.25)" stroke-width="1.5"
+                      stroke-dasharray="4 4" fill="none"/>
+                <!-- Trajectory dots -->
+                <circle cx="80" cy="75" r="3" fill="rgba(183,255,60,0.5)"/>
+                <circle cx="110" cy="45" r="2" fill="rgba(183,255,60,0.3)"/>
+                <!-- Label -->
+                <text x="40" y="75" font-family="Inter,sans-serif" font-size="7" font-weight="700"
+                      letter-spacing="0.1em" fill="rgba(183,255,60,0.5)" text-anchor="middle">TARGET</text>
+              </svg>
+            </div>
+            <div>
+              <h3 class="platform__card-title">Execution</h3>
+              <p class="platform__card-desc">Translate decisions into precise actions across robots, actuators, conveyors, and controllers.</p>
+            </div>
+            <div class="platform__card-tags">
+              <span class="tag">Robot Control</span>
+              <span class="tag">Actuators</span>
+              <span class="tag">PLC</span>
+              <span class="tag">Motion</span>
+            </div>
+          </article>
+
+        </div><!-- .platform__cards -->
+      </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════════════
+         PRODUCT DASHBOARD SHOWCASE
+    ═══════════════════════════════════════════════ -->
+    <section class="dashboard" id="solutions" aria-labelledby="dashboard-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="label-accent">Product Interface</span>
+          <h2 id="dashboard-heading" style="margin-top:12px;">From sensor signal<br>to physical action.</h2>
+          <p>A conceptual look at how an intelligent workcell might be designed and monitored.</p>
+        </div>
+
+        <div class="dashboard__frame reveal" role="region" aria-label="Conceptual product dashboard">
+
+          <!-- Title bar -->
+          <div class="dashboard__titlebar">
+            <div class="dashboard__titlebar-left">
+              <div class="dashboard__dots" aria-hidden="true">
+                <div class="dashboard__dot"></div>
+                <div class="dashboard__dot"></div>
+                <div class="dashboard__dot"></div>
+              </div>
+              <span class="dashboard__title">RoboFlow Studio — WORKCELL / ASSEMBLY-04</span>
+            </div>
+            <div class="dashboard__status-badge">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>Active</span>
+            </div>
+          </div>
+
+          <!-- Body -->
+          <div class="dashboard__body">
+
+            <!-- Sidebar -->
+            <aside class="dashboard__sidebar" aria-label="Component selection">
+              <div class="dashboard__sidebar-section">
+                <div class="dashboard__sidebar-label">Components</div>
+                <button class="dashboard__component-tab active" data-component="robot" id="tab-robot" aria-pressed="true">
+                  <span class="dashboard__tab-dot" aria-hidden="true"></span>
+                  <span class="dashboard__tab-name">Robot</span>
+                </button>
+                <button class="dashboard__component-tab" data-component="vision" id="tab-vision" aria-pressed="false">
+                  <span class="dashboard__tab-dot" style="background:var(--accent-secondary)" aria-hidden="true"></span>
+                  <span class="dashboard__tab-name">Vision</span>
+                </button>
+                <button class="dashboard__component-tab" data-component="conveyor" id="tab-conveyor" aria-pressed="false">
+                  <span class="dashboard__tab-dot" style="background:var(--warning)" aria-hidden="true"></span>
+                  <span class="dashboard__tab-name">Conveyor</span>
+                </button>
+                <button class="dashboard__component-tab" data-component="gripper" id="tab-gripper" aria-pressed="false">
+                  <span class="dashboard__tab-dot" style="background:rgba(255,255,255,0.4)" aria-hidden="true"></span>
+                  <span class="dashboard__tab-name">Gripper</span>
+                </button>
+              </div>
+            </aside>
+
+            <!-- Main panel -->
+            <div class="dashboard__main">
+
+              <!-- Workcell view -->
+              <div class="dashboard__view">
+                <div class="dashboard__view-label" id="pipeline-view-label">Robot Control</div>
+                <!-- Dashboard mini workcell SVG -->
+                <div class="dashboard__workcell-canvas" aria-label="Workcell schematic view" role="img">
+                  <svg viewBox="0 0 360 260" fill="none" xmlns="http://www.w3.org/2000/svg" width="360">
+                    <rect width="360" height="260" fill="none"/>
+
+                    <!-- Grid -->
+                    <pattern id="grid2" width="30" height="30" patternUnits="userSpaceOnUse">
+                      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="rgba(255,255,255,0.025)" stroke-width="1"/>
+                    </pattern>
+                    <rect width="360" height="260" fill="url(#grid2)"/>
+
+                    <!-- Robot -->
+                    <rect x="110" y="175" width="40" height="9" rx="2" fill="#11151A" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+                    <line x1="130" y1="175" x2="130" y2="140" stroke="#2A3340" stroke-width="9" stroke-linecap="round"/>
+                    <circle cx="130" cy="138" r="6" fill="#11151A" stroke="rgba(183,255,60,0.5)" stroke-width="1.5"/>
+                    <circle cx="130" cy="138" r="3" fill="#B7FF3C" opacity="0.8"/>
+                    <line x1="130" y1="138" x2="155" y2="115" stroke="#2A3340" stroke-width="7" stroke-linecap="round"/>
+                    <circle cx="155" cy="113" r="5" fill="#11151A" stroke="rgba(183,255,60,0.4)" stroke-width="1.2"/>
+                    <circle cx="155" cy="113" r="2.5" fill="#B7FF3C" opacity="0.6"/>
+                    <line x1="155" y1="113" x2="172" y2="100" stroke="#2A3340" stroke-width="5" stroke-linecap="round"/>
+                    <!-- Gripper -->
+                    <line x1="172" y1="100" x2="168" y2="93" stroke="#B7FF3C" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+                    <line x1="172" y1="100" x2="178" y2="93" stroke="#B7FF3C" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+
+                    <!-- Conveyor -->
+                    <rect x="60" y="188" width="240" height="18" rx="3" fill="#0D1014" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+                    <ellipse cx="60" cy="197" rx="5" ry="7" fill="#11151A" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+                    <ellipse cx="300" cy="197" rx="5" ry="7" fill="#11151A" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+                    <!-- Parts -->
+                    <rect x="85" y="190" width="18" height="14" rx="2" fill="#171C22" stroke="rgba(102,217,255,0.3)" stroke-width="1"/>
+                    <rect x="145" y="190" width="18" height="14" rx="2" fill="#171C22" stroke="rgba(183,255,60,0.25)" stroke-width="1"/>
+                    <rect x="205" y="190" width="18" height="14" rx="2" fill="#171C22" stroke="rgba(255,184,77,0.3)" stroke-width="1"/>
+
+                    <!-- Vision camera -->
+                    <rect x="193" y="50" width="36" height="24" rx="3" fill="#11151A" stroke="rgba(102,217,255,0.5)" stroke-width="1.5"/>
+                    <circle cx="211" cy="62" r="9" fill="#0D1014" stroke="rgba(102,217,255,0.4)" stroke-width="1.2"/>
+                    <circle cx="211" cy="62" r="5" fill="rgba(102,217,255,0.15)"/>
+                    <circle cx="211" cy="62" r="2.5" fill="rgba(102,217,255,0.5)"/>
+                    <line x1="211" y1="74" x2="211" y2="100" stroke="rgba(255,255,255,0.1)" stroke-width="1" stroke-dasharray="3 3"/>
+                    <!-- Scan beam -->
+                    <path d="M 198 100 L 175 188 L 248 188 L 230 100 Z" fill="rgba(102,217,255,0.04)" stroke="rgba(102,217,255,0.1)" stroke-width="1"/>
+
+                    <!-- Labels -->
+                    <text x="82" y="177" font-family="Inter,sans-serif" font-size="8" font-weight="700"
+                          letter-spacing="0.1em" fill="rgba(183,255,60,0.5)">ROBOT</text>
+                    <text x="211" y="46" font-family="Inter,sans-serif" font-size="8" font-weight="700"
+                          letter-spacing="0.1em" fill="rgba(102,217,255,0.6)" text-anchor="middle">VISION</text>
+                    <text x="180" y="218" font-family="Inter,sans-serif" font-size="8" font-weight="700"
+                          letter-spacing="0.1em" fill="rgba(255,255,255,0.2)" text-anchor="middle">CONVEYOR</text>
+
+                    <!-- Trajectory arc (for robot pick) -->
+                    <path d="M 172 98 Q 200 140 213 188" stroke="rgba(183,255,60,0.2)" stroke-width="1.5"
+                          stroke-dasharray="4 4" fill="none"/>
+                  </svg>
+                </div>
+              </div>
+
+              <!-- Pipeline panel -->
+              <div class="dashboard__pipeline" aria-label="Pipeline steps" aria-live="polite">
+                <div class="dashboard__pipeline-title" id="pipeline-label">Pipeline</div>
+                <div class="pipeline-steps" id="pipeline-steps">
+                  <!-- Filled by JS -->
+                </div>
+              </div>
+
+            </div><!-- .dashboard__main -->
+
+          </div><!-- .dashboard__body -->
+
+          <!-- Metrics bar -->
+          <div class="dashboard__metrics" role="region" aria-label="System metrics">
+            <div class="dashboard__metric">
+              <div class="dashboard__metric-label">AI Status</div>
+              <div class="dashboard__metric-value accent">97.8%</div>
+              <div class="dashboard__metric-sub">Confidence</div>
+            </div>
+            <div class="dashboard__metric">
+              <div class="dashboard__metric-label">Cycle Time</div>
+              <div class="dashboard__metric-value">8.4 s</div>
+              <div class="dashboard__metric-sub">Per part</div>
+            </div>
+            <div class="dashboard__metric">
+              <div class="dashboard__metric-label">Vision</div>
+              <div class="dashboard__metric-value blue">Active</div>
+              <div class="dashboard__metric-sub">18 ms latency</div>
+            </div>
+            <div class="dashboard__metric">
+              <div class="dashboard__metric-label">Robot</div>
+              <div class="dashboard__metric-value">Ready</div>
+              <div class="dashboard__metric-sub">10 kg payload</div>
+            </div>
+          </div>
+
+          <!-- Concept notice -->
+          <div class="dashboard__concept-notice">
+            Conceptual interface — metrics shown are illustrative demonstration data
+          </div>
+
+        </div><!-- .dashboard__frame -->
+      </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════════════
+         WORKFLOW
+    ═══════════════════════════════════════════════ -->
+    <section class="workflow" id="workflow" aria-labelledby="workflow-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="label">Process</span>
+          <h2 id="workflow-heading" style="margin-top:12px;">The workflow from<br>idea to deployment.</h2>
+        </div>
+
+        <div class="workflow__stages" role="list">
+
+          <div class="workflow__line-wrap" aria-hidden="true">
+            <div class="workflow__line-bg"></div>
+            <div class="workflow__line-active" id="workflow-line"></div>
+          </div>
+
+          <!-- Stage 1 -->
+          <article class="workflow__stage reveal" role="listitem">
+            <div class="workflow__stage-num">01</div>
+            <svg class="workflow__stage-icon" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <rect x="4" y="8" width="32" height="24" rx="3" stroke="rgba(183,255,60,0.5)" stroke-width="1.5"/>
+              <line x1="10" y1="16" x2="30" y2="16" stroke="rgba(183,255,60,0.4)" stroke-width="1.2"/>
+              <line x1="10" y1="21" x2="24" y2="21" stroke="rgba(183,255,60,0.3)" stroke-width="1.2"/>
+              <line x1="10" y1="26" x2="20" y2="26" stroke="rgba(183,255,60,0.2)" stroke-width="1.2"/>
+              <circle cx="33" cy="8" r="5" fill="rgba(183,255,60,0.15)" stroke="rgba(183,255,60,0.4)" stroke-width="1.2"/>
+              <line x1="31" y1="8" x2="35" y2="8" stroke="#B7FF3C" stroke-width="1.5"/>
+              <line x1="33" y1="6" x2="33" y2="10" stroke="#B7FF3C" stroke-width="1.5"/>
+            </svg>
+            <div class="workflow__stage-title">Define</div>
+            <p class="workflow__stage-desc">Map the process. Identify the workcell, components, and decision logic that need to work together.</p>
+          </article>
+
+          <!-- Stage 2 -->
+          <article class="workflow__stage reveal reveal-delay-1" role="listitem">
+            <div class="workflow__stage-num">02</div>
+            <svg class="workflow__stage-icon" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <circle cx="20" cy="20" r="10" stroke="rgba(102,217,255,0.5)" stroke-width="1.5"/>
+              <circle cx="20" cy="20" r="6" fill="rgba(102,217,255,0.1)" stroke="rgba(102,217,255,0.4)" stroke-width="1"/>
+              <circle cx="20" cy="20" r="2.5" fill="rgba(102,217,255,0.7)"/>
+              <line x1="20" y1="6" x2="20" y2="10" stroke="rgba(102,217,255,0.4)" stroke-width="1.5"/>
+              <line x1="20" y1="30" x2="20" y2="34" stroke="rgba(102,217,255,0.4)" stroke-width="1.5"/>
+              <line x1="6" y1="20" x2="10" y2="20" stroke="rgba(102,217,255,0.4)" stroke-width="1.5"/>
+              <line x1="30" y1="20" x2="34" y2="20" stroke="rgba(102,217,255,0.4)" stroke-width="1.5"/>
+            </svg>
+            <div class="workflow__stage-title">Perceive</div>
+            <p class="workflow__stage-desc">Connect cameras and sensors. Configure the perception layer to understand the physical environment.</p>
+          </article>
+
+          <!-- Stage 3 -->
+          <article class="workflow__stage reveal reveal-delay-2" role="listitem">
+            <div class="workflow__stage-num">03</div>
+            <svg class="workflow__stage-icon" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <rect x="14" y="4" width="12" height="10" rx="2" fill="rgba(183,255,60,0.1)" stroke="rgba(183,255,60,0.5)" stroke-width="1.2"/>
+              <rect x="4" y="26" width="10" height="10" rx="2" fill="rgba(183,255,60,0.08)" stroke="rgba(183,255,60,0.3)" stroke-width="1.2"/>
+              <rect x="26" y="26" width="10" height="10" rx="2" fill="rgba(183,255,60,0.08)" stroke="rgba(183,255,60,0.3)" stroke-width="1.2"/>
+              <line x1="20" y1="14" x2="9" y2="26" stroke="rgba(183,255,60,0.3)" stroke-width="1" stroke-dasharray="3 3"/>
+              <line x1="20" y1="14" x2="31" y2="26" stroke="rgba(183,255,60,0.3)" stroke-width="1" stroke-dasharray="3 3"/>
+              <circle cx="20" cy="20" r="3" fill="rgba(183,255,60,0.6)"/>
+            </svg>
+            <div class="workflow__stage-title">Decide</div>
+            <p class="workflow__stage-desc">Build intelligent behavior using AI models and planning systems to translate perception into action.</p>
+          </article>
+
+          <!-- Stage 4 -->
+          <article class="workflow__stage reveal reveal-delay-3" role="listitem">
+            <div class="workflow__stage-num">04</div>
+            <svg class="workflow__stage-icon" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+              <rect x="6" y="6" width="28" height="28" rx="4" stroke="rgba(183,255,60,0.4)" stroke-width="1.5" stroke-dasharray="4 3"/>
+              <line x1="20" y1="12" x2="20" y2="28" stroke="rgba(183,255,60,0.4)" stroke-width="1.5"/>
+              <polyline points="14,22 20,28 26,22" fill="none" stroke="#B7FF3C" stroke-width="1.5" stroke-linejoin="round"/>
+            </svg>
+            <div class="workflow__stage-title">Deploy</div>
+            <p class="workflow__stage-desc">Move from simulation to the physical workcell. Monitor, iterate, and operate in the real world.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════════════
+         CONCEPTUAL APPLICATION
+    ═══════════════════════════════════════════════ -->
+    <section class="application" id="solutions-detail" aria-labelledby="application-heading">
+      <div class="container">
+        <div class="application__inner">
+
+          <!-- Left: text -->
+          <div class="reveal">
+            <span class="label-accent">Conceptual Example</span>
+            <h2 id="application-heading" style="margin-top:12px;">Automate the decisions between perception and action.</h2>
+            <p style="margin-top:16px; max-width: none;">
+              A vision-guided sorting workcell demonstrates how RoboFlow connects each layer of the system — from raw camera input through classification and into precise robotic placement.
+            </p>
+
+            <div class="application__steps">
+              <div class="app-step">
+                <span class="app-step__num">01</span>
+                <div class="app-step__content">
+                  <div class="app-step__title">Camera acquires part</div>
+                  <p class="app-step__desc">Overhead vision system captures the incoming object on the conveyor.</p>
+                </div>
+              </div>
+              <div class="app-step">
+                <span class="app-step__num">02</span>
+                <div class="app-step__content">
+                  <div class="app-step__title">Identify and classify</div>
+                  <p class="app-step__desc">Detection model identifies the object type, shape, and orientation.</p>
+                </div>
+              </div>
+              <div class="app-step">
+                <span class="app-step__num">03</span>
+                <div class="app-step__content">
+                  <div class="app-step__title">Calculate pick position</div>
+                  <p class="app-step__desc">Planning system generates a pick trajectory based on object pose.</p>
+                </div>
+              </div>
+              <div class="app-step">
+                <span class="app-step__num">04</span>
+                <div class="app-step__content">
+                  <div class="app-step__title">Robot picks and places</div>
+                  <p class="app-step__desc">Controller executes the motion — placing the part into the correct bin.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: sorting visualization -->
+          <div class="sorting-vis reveal reveal-delay-2">
+            <div class="sorting-vis__header">
+              <div>
+                <span class="label">Vision-Guided Sorting</span>
+              </div>
+              <span class="dashboard__status-badge">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span style="font-size:0.625rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent)">Conceptual</span>
+              </span>
+            </div>
+            <div class="sorting-vis__body">
+              <svg viewBox="0 0 360 280" fill="none" xmlns="http://www.w3.org/2000/svg"
+                   role="img" aria-label="Sorting workcell diagram: conveyor, camera, robot, and sorting bins">
+                <!-- Grid bg -->
+                <pattern id="grid3" width="24" height="24" patternUnits="userSpaceOnUse">
+                  <path d="M 24 0 L 0 0 0 24" fill="none" stroke="rgba(255,255,255,0.025)" stroke-width="1"/>
+                </pattern>
+                <rect width="360" height="280" fill="url(#grid3)" rx="4"/>
+
+                <!-- CONVEYOR -->
+                <rect x="20" y="120" width="200" height="20" rx="3" fill="#0D1014" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+                <ellipse cx="20" cy="130" rx="4" ry="7" fill="#11151A" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+                <ellipse cx="220" cy="130" rx="4" ry="7" fill="#11151A" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+                <!-- Parts -->
+                <rect x="30" y="122" width="16" height="16" rx="2" fill="#171C22" stroke="rgba(102,217,255,0.4)" stroke-width="1.2"/>
+                <rect x="75" y="122" width="16" height="16" rx="2" fill="#171C22" stroke="rgba(183,255,60,0.4)" stroke-width="1.2"/>
+                <rect x="120" y="122" width="16" height="16" rx="2" fill="#171C22" stroke="rgba(255,184,77,0.4)" stroke-width="1.2"/>
+                <!-- Arrow on conveyor -->
+                <text x="195" y="134" font-family="Inter,sans-serif" font-size="10" fill="rgba(255,255,255,0.2)">→</text>
+                <text x="118" y="115" font-family="Inter,sans-serif" font-size="7" font-weight="700"
+                      letter-spacing="0.1em" fill="rgba(255,255,255,0.2)" text-anchor="middle">CONVEYOR</text>
+
+                <!-- CAMERA -->
+                <rect x="86" y="40" width="34" height="22" rx="3" fill="#11151A" stroke="rgba(102,217,255,0.5)" stroke-width="1.5"/>
+                <circle cx="103" cy="51" r="8" fill="#0D1014" stroke="rgba(102,217,255,0.5)" stroke-width="1.2"/>
+                <circle cx="103" cy="51" r="4" fill="rgba(102,217,255,0.2)"/>
+                <circle cx="103" cy="51" r="2" fill="rgba(102,217,255,0.6)"/>
+                <line x1="103" y1="62" x2="103" y2="88" stroke="rgba(255,255,255,0.1)" stroke-width="1" stroke-dasharray="3 3"/>
+                <!-- Scan cone -->
+                <path d="M 92 88 L 75 120 L 132 120 L 118 88 Z"
+                      fill="rgba(102,217,255,0.05)" stroke="rgba(102,217,255,0.15)" stroke-width="1"/>
+                <text x="103" y="36" font-family="Inter,sans-serif" font-size="7" font-weight="700"
+                      letter-spacing="0.1em" fill="rgba(102,217,255,0.6)" text-anchor="middle">CAMERA</text>
+
+                <!-- ROBOT -->
+                <rect x="215" y="100" width="30" height="8" rx="2" fill="#11151A" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+                <line x1="230" y1="100" x2="230" y2="75" stroke="#2A3340" stroke-width="8" stroke-linecap="round"/>
+                <circle cx="230" cy="73" r="5" fill="#11151A" stroke="rgba(183,255,60,0.5)" stroke-width="1.5"/>
+                <circle cx="230" cy="73" r="2.5" fill="#B7FF3C" opacity="0.8"/>
+                <line x1="230" y1="73" x2="250" y2="55" stroke="#2A3340" stroke-width="6" stroke-linecap="round"/>
+                <circle cx="250" cy="53" r="4" fill="#11151A" stroke="rgba(183,255,60,0.4)" stroke-width="1.2"/>
+                <line x1="250" y1="53" x2="260" y2="43" stroke="#2A3340" stroke-width="4" stroke-linecap="round"/>
+                <!-- Gripper -->
+                <line x1="260" y1="42" x2="256" y2="36" stroke="#B7FF3C" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+                <line x1="260" y1="42" x2="265" y2="36" stroke="#B7FF3C" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+                <!-- Pick trajectory -->
+                <path d="M 228 100 Q 200 115 128 130" stroke="rgba(183,255,60,0.2)" stroke-width="1.5"
+                      stroke-dasharray="4 4" fill="none"/>
+                <text x="265" y="95" font-family="Inter,sans-serif" font-size="7" font-weight="700"
+                      letter-spacing="0.1em" fill="rgba(183,255,60,0.5)" text-anchor="middle">ROBOT</text>
+
+                <!-- BINS -->
+                <g>
+                  <!-- Bin A -->
+                  <rect x="270" y="150" width="50" height="40" rx="3"
+                        fill="rgba(102,217,255,0.06)" stroke="rgba(102,217,255,0.3)" stroke-width="1.2"/>
+                  <text x="295" y="174" font-family="Inter,sans-serif" font-size="7" font-weight="700"
+                        letter-spacing="0.08em" fill="rgba(102,217,255,0.6)" text-anchor="middle">BIN A</text>
+
+                  <!-- Bin B -->
+                  <rect x="270" y="200" width="50" height="40" rx="3"
+                        fill="rgba(183,255,60,0.06)" stroke="rgba(183,255,60,0.25)" stroke-width="1.2"/>
+                  <text x="295" y="224" font-family="Inter,sans-serif" font-size="7" font-weight="700"
+                        letter-spacing="0.08em" fill="rgba(183,255,60,0.5)" text-anchor="middle">BIN B</text>
+
+                  <!-- Bin C -->
+                  <rect x="270" y="248" width="50" height="26" rx="3"
+                        fill="rgba(255,184,77,0.06)" stroke="rgba(255,184,77,0.2)" stroke-width="1.2"/>
+                  <text x="295" y="265" font-family="Inter,sans-serif" font-size="7" font-weight="700"
+                        letter-spacing="0.08em" fill="rgba(255,184,77,0.5)" text-anchor="middle">REJECT</text>
+                </g>
+
+                <!-- Flow arrows from robot to bins -->
+                <line x1="248" y1="130" x2="270" y2="162" stroke="rgba(183,255,60,0.15)" stroke-width="1" stroke-dasharray="3 3"/>
+                <line x1="248" y1="140" x2="270" y2="215" stroke="rgba(183,255,60,0.1)" stroke-width="1" stroke-dasharray="3 3"/>
+
+                <!-- Labels -->
+                <text x="10" y="12" font-family="Inter,sans-serif" font-size="7" font-weight="700"
+                      letter-spacing="0.1em" fill="rgba(255,255,255,0.15)">WORKCELL LAYOUT</text>
+              </svg>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════════════
+         TECHNOLOGY GRID
+    ═══════════════════════════════════════════════ -->
+    <section class="tech-grid" id="technology" aria-labelledby="tech-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 id="tech-heading">Designed around<br>the real stack.</h2>
+          <p>RoboFlow is conceptually built around the actual technical requirements of intelligent robotic systems.</p>
+        </div>
+
+        <div class="tech-grid__items">
+
+          <!-- Computer Vision -->
+          <div class="tech-item reveal">
+            <svg class="tech-item__icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <circle cx="16" cy="16" r="8" stroke="rgba(102,217,255,0.5)" stroke-width="1.5"/>
+              <circle cx="16" cy="16" r="4" fill="rgba(102,217,255,0.15)" stroke="rgba(102,217,255,0.4)" stroke-width="1"/>
+              <circle cx="16" cy="16" r="1.5" fill="rgba(102,217,255,0.8)"/>
+              <line x1="16" y1="4" x2="16" y2="8" stroke="rgba(102,217,255,0.4)" stroke-width="1.5"/>
+              <line x1="16" y1="24" x2="16" y2="28" stroke="rgba(102,217,255,0.4)" stroke-width="1.5"/>
+              <line x1="4" y1="16" x2="8" y2="16" stroke="rgba(102,217,255,0.4)" stroke-width="1.5"/>
+              <line x1="24" y1="16" x2="28" y2="16" stroke="rgba(102,217,255,0.4)" stroke-width="1.5"/>
+            </svg>
+            <h3 class="tech-item__title">Computer Vision</h3>
+            <p class="tech-item__desc">Frame-level perception for real-time understanding of the physical scene.</p>
+          </div>
+
+          <!-- Object Detection -->
+          <div class="tech-item reveal reveal-delay-1">
+            <svg class="tech-item__icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <rect x="8" y="8" width="16" height="16" rx="2" stroke="rgba(183,255,60,0.5)" stroke-width="1.5" stroke-dasharray="4 2"/>
+              <rect x="12" y="12" width="8" height="8" rx="1" fill="rgba(183,255,60,0.1)" stroke="rgba(183,255,60,0.6)" stroke-width="1"/>
+              <line x1="4" y1="4" x2="8" y2="8" stroke="rgba(183,255,60,0.3)" stroke-width="1"/>
+              <line x1="28" y1="4" x2="24" y2="8" stroke="rgba(183,255,60,0.3)" stroke-width="1"/>
+              <line x1="4" y1="28" x2="8" y2="24" stroke="rgba(183,255,60,0.3)" stroke-width="1"/>
+              <line x1="28" y1="28" x2="24" y2="24" stroke="rgba(183,255,60,0.3)" stroke-width="1"/>
+            </svg>
+            <h3 class="tech-item__title">Object Detection</h3>
+            <p class="tech-item__desc">Identify, locate, and classify objects within the robot workspace.</p>
+          </div>
+
+          <!-- Robotic Control -->
+          <div class="tech-item reveal reveal-delay-2">
+            <svg class="tech-item__icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <circle cx="16" cy="26" r="4" fill="#11151A" stroke="rgba(183,255,60,0.4)" stroke-width="1.5"/>
+              <circle cx="16" cy="26" r="2" fill="rgba(183,255,60,0.5)"/>
+              <line x1="16" y1="22" x2="16" y2="14" stroke="#2A3340" stroke-width="5" stroke-linecap="round"/>
+              <circle cx="16" cy="12" r="3" fill="#11151A" stroke="rgba(183,255,60,0.5)" stroke-width="1.2"/>
+              <line x1="16" y1="12" x2="24" y2="6" stroke="#2A3340" stroke-width="4" stroke-linecap="round"/>
+              <circle cx="24" cy="5" r="2.5" fill="#11151A" stroke="rgba(183,255,60,0.5)" stroke-width="1.2"/>
+              <circle cx="24" cy="5" r="1.2" fill="rgba(183,255,60,0.6)"/>
+            </svg>
+            <h3 class="tech-item__title">Robotic Control</h3>
+            <p class="tech-item__desc">Joint-level and Cartesian control across multi-axis robotic systems.</p>
+          </div>
+
+          <!-- Sensor Integration -->
+          <div class="tech-item reveal reveal-delay-3">
+            <svg class="tech-item__icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <circle cx="16" cy="16" r="3" fill="rgba(255,184,77,0.3)" stroke="rgba(255,184,77,0.6)" stroke-width="1.5"/>
+              <path d="M 10 10 Q 6 6 4 4" stroke="rgba(255,184,77,0.3)" stroke-width="1.2" fill="none"/>
+              <path d="M 22 10 Q 26 6 28 4" stroke="rgba(255,184,77,0.3)" stroke-width="1.2" fill="none"/>
+              <path d="M 10 22 Q 6 26 4 28" stroke="rgba(255,184,77,0.3)" stroke-width="1.2" fill="none"/>
+              <path d="M 22 22 Q 26 26 28 28" stroke="rgba(255,184,77,0.3)" stroke-width="1.2" fill="none"/>
+              <circle cx="16" cy="16" r="7" stroke="rgba(255,184,77,0.2)" stroke-width="1" stroke-dasharray="3 3"/>
+              <circle cx="16" cy="16" r="11" stroke="rgba(255,184,77,0.1)" stroke-width="1" stroke-dasharray="3 3"/>
+            </svg>
+            <h3 class="tech-item__title">Sensor Integration</h3>
+            <p class="tech-item__desc">Unified interface for force, torque, depth, LIDAR and encoder feedback.</p>
+          </div>
+
+          <!-- Embedded Systems -->
+          <div class="tech-item reveal">
+            <svg class="tech-item__icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <rect x="8" y="8" width="16" height="16" rx="2" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
+              <rect x="12" y="12" width="8" height="8" rx="1" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+              <line x1="12" y1="6" x2="12" y2="8" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
+              <line x1="16" y1="6" x2="16" y2="8" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
+              <line x1="20" y1="6" x2="20" y2="8" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
+              <line x1="12" y1="24" x2="12" y2="26" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
+              <line x1="16" y1="24" x2="16" y2="26" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
+              <line x1="20" y1="24" x2="20" y2="26" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
+            </svg>
+            <h3 class="tech-item__title">Embedded Systems</h3>
+            <p class="tech-item__desc">Real-time control at the hardware layer — microcontrollers, FPGAs, and edge compute.</p>
+          </div>
+
+          <!-- Industrial Automation -->
+          <div class="tech-item reveal reveal-delay-1">
+            <svg class="tech-item__icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <rect x="4" y="18" width="8" height="10" rx="1" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.2)" stroke-width="1.2"/>
+              <rect x="14" y="12" width="8" height="16" rx="1" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.2)" stroke-width="1.2"/>
+              <rect x="24" y="8" width="4" height="20" rx="1" fill="rgba(183,255,60,0.08)" stroke="rgba(183,255,60,0.3)" stroke-width="1.2"/>
+              <line x1="4" y1="28" x2="28" y2="28" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
+            </svg>
+            <h3 class="tech-item__title">Industrial Automation</h3>
+            <p class="tech-item__desc">PLC integration, industrial protocols, and production-grade reliability requirements.</p>
+          </div>
+
+          <!-- AI / ML -->
+          <div class="tech-item reveal reveal-delay-2">
+            <svg class="tech-item__icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <circle cx="16" cy="8" r="3" fill="rgba(183,255,60,0.15)" stroke="rgba(183,255,60,0.5)" stroke-width="1.2"/>
+              <circle cx="6" cy="22" r="3" fill="rgba(183,255,60,0.1)" stroke="rgba(183,255,60,0.3)" stroke-width="1.2"/>
+              <circle cx="26" cy="22" r="3" fill="rgba(183,255,60,0.1)" stroke="rgba(183,255,60,0.3)" stroke-width="1.2"/>
+              <circle cx="16" cy="18" r="4" fill="rgba(183,255,60,0.15)" stroke="rgba(183,255,60,0.6)" stroke-width="1.5"/>
+              <circle cx="16" cy="18" r="1.5" fill="#B7FF3C"/>
+              <line x1="16" y1="11" x2="16" y2="14" stroke="rgba(183,255,60,0.3)" stroke-width="1"/>
+              <line x1="9" y1="20" x2="12" y2="18" stroke="rgba(183,255,60,0.3)" stroke-width="1"/>
+              <line x1="23" y1="20" x2="20" y2="18" stroke="rgba(183,255,60,0.3)" stroke-width="1"/>
+            </svg>
+            <h3 class="tech-item__title">AI / ML</h3>
+            <p class="tech-item__desc">Model inference, training pipelines, and multimodal AI for robotic decision-making.</p>
+          </div>
+
+          <!-- Motion Planning -->
+          <div class="tech-item reveal reveal-delay-3">
+            <svg class="tech-item__icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <circle cx="6" cy="26" r="3" fill="rgba(102,217,255,0.15)" stroke="rgba(102,217,255,0.4)" stroke-width="1.2"/>
+              <circle cx="26" cy="8" r="3" fill="rgba(102,217,255,0.15)" stroke="rgba(102,217,255,0.5)" stroke-width="1.2"/>
+              <path d="M 8 24 Q 16 10 24 10" stroke="rgba(102,217,255,0.5)" stroke-width="1.5" fill="none" stroke-dasharray="4 2"/>
+              <circle cx="14" cy="18" r="2" fill="rgba(102,217,255,0.3)" stroke="rgba(102,217,255,0.5)" stroke-width="1"/>
+              <circle cx="20" cy="13" r="2" fill="rgba(102,217,255,0.3)" stroke="rgba(102,217,255,0.5)" stroke-width="1"/>
+              <circle cx="26" cy="8" r="2" fill="rgba(102,217,255,0.5)"/>
+            </svg>
+            <h3 class="tech-item__title">Motion Planning</h3>
+            <p class="tech-item__desc">Trajectory generation, collision avoidance, and kinematic constraint solving.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════════════
+         FINAL CTA
+    ═══════════════════════════════════════════════ -->
+    <section class="cta-section" id="cta" aria-labelledby="cta-heading">
+      <div class="container cta-section__inner">
+        <div class="reveal">
+          <span class="label">Get Started</span>
+          <h2 id="cta-heading" style="margin-top:16px;">
+            The next generation of automation<br>starts with one system.
+          </h2>
+          <p style="margin-top:20px;">
+            Explore how intelligent perception, decision-making, and robotic execution can work together.
+          </p>
+          <div class="cta-section__actions">
+            <a href="#platform" class="btn btn-primary cta-section__btn" id="cta-primary-btn">
+              Explore RoboFlow <span class="btn-arrow" aria-hidden="true">→</span>
+            </a>
+          </div>
+          <p class="cta-section__note">Concept platform · Robotics × AI</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ═══════════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__inner">
+
+        <!-- Brand -->
+        <div class="footer__brand">
+          <div class="footer__brand-name">
+            <svg width="22" height="22" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+              <circle cx="14" cy="14" r="3.5" fill="#B7FF3C"/>
+              <line x1="14" y1="10.5" x2="14" y2="2" stroke="#B7FF3C" stroke-width="1.5" stroke-linecap="round"/>
+              <circle cx="14" cy="2" r="2" fill="none" stroke="rgba(183,255,60,0.4)" stroke-width="1.2"/>
+              <line x1="14" y1="17.5" x2="14" y2="26" stroke="#B7FF3C" stroke-width="1.5" stroke-linecap="round"/>
+              <circle cx="14" cy="26" r="2" fill="none" stroke="rgba(183,255,60,0.4)" stroke-width="1.2"/>
+              <line x1="10.5" y1="14" x2="2" y2="14" stroke="#B7FF3C" stroke-width="1.5" stroke-linecap="round"/>
+              <circle cx="2" cy="14" r="2" fill="none" stroke="rgba(183,255,60,0.4)" stroke-width="1.2"/>
+              <line x1="17.5" y1="14" x2="26" y2="14" stroke="#B7FF3C" stroke-width="1.5" stroke-linecap="round"/>
+              <circle cx="26" cy="14" r="2" fill="none" stroke="rgba(183,255,60,0.4)" stroke-width="1.2"/>
+            </svg>
+            <span class="footer__brand-wordmark">RoboFlow</span>
+          </div>
+          <p class="footer__brand-desc">Intelligent automation for the physical world.</p>
+        </div>
+
+        <!-- Nav -->
+        <nav class="footer__nav" aria-label="Footer navigation">
+          <div class="footer__nav-group">
+            <h4>Platform</h4>
+            <ul>
+              <li><a href="#platform">Platform</a></li>
+              <li><a href="#solutions">Solutions</a></li>
+              <li><a href="#workflow">Workflow</a></li>
+              <li><a href="#technology">Technology</a></li>
+            </ul>
+          </div>
+          <div class="footer__nav-group">
+            <h4>Project</h4>
+            <ul>
+              <li><a href="#cta">Contact</a></li>
+              <li><a href="README.md">README</a></li>
+              <li><a href="DECISIONS.md">Decisions</a></li>
+            </ul>
+          </div>
+        </nav>
+
+      </div>
+
+      <!-- Bottom bar -->
+      <div class="footer__bottom">
+        <span class="footer__bottom-left">Concept Project · No real customers or deployments</span>
+        <span class="footer__bottom-right">© 2026 RoboFlow</span>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ═══════════════════════════════════════════════
+       EASTER EGG TERMINAL
+  ═══════════════════════════════════════════════ -->
+  <div class="easter-egg-overlay" id="easter-egg" role="dialog" aria-label="Secret terminal" aria-modal="true">
+    <button class="easter-egg-close" id="easter-egg-close" aria-label="Close terminal">[ close ]</button>
+    <div class="easter-egg-line">&gt; system.debug()</div>
+    <div class="easter-egg-line" style="color:var(--text-muted);">Initializing debug session...</div>
+    <div class="easter-egg-line" style="color:var(--accent-secondary);">ROBOTICS MODE: ON</div>
+    <div class="easter-egg-line" style="color:var(--accent);">HUMANS: APPROVED</div>
+    <div class="easter-egg-line" style="color:var(--text-muted);">&gt; <span class="easter-egg-cursor">_</span></div>
+  </div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
